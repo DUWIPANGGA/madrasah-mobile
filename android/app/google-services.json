@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "243755179358",
+    "project_id": "emadrasah2app",
+    "storage_bucket": "emadrasah2app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243755179358:android:0a647be257b43110bb03cf",
+        "android_client_info": {
+          "package_name": "com.example.emadrasah2_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "243755179358-eu7lkb6v7rb7qv8prm6e5srikg9k5fov.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.emadrasah2_app",
+            "certificate_hash": "8a12d9563df271081d8712b398a00790aff6c898"
+          }
+        },
+        {
+          "client_id": "243755179358-k2m3sss5pbeenibjf1n1c0n4ap1v0s3q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.emadrasah2_app",
+            "certificate_hash": "2ffd55fcf9fd0a2d6e08f79b342e620efcad6831"
+          }
+        },
+        {
+          "client_id": "243755179358-3159u05svje57tu1g0crmd6nb41k3k10.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3g6K9uKAUCTPPvyT08boZOS8-akkdrZQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "243755179358-3159u05svje57tu1g0crmd6nb41k3k10.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
